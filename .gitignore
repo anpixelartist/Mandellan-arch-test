@@ -1,0 +1,15 @@
+# Ignore data directories
+data/bronze/*
+data/silver/*
+data/gold/*
+!data/**/.gitkeep  # Keep the empty folders in the repo structure
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env
